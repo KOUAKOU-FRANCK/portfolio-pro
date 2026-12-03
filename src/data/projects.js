@@ -5,6 +5,45 @@
 // À FAIRE : remplacer les images par de vraies captures d'écran dans public/images/projets/.
 export const projects = [
   {
+    id: "formalive",
+    nom: "FormaLive — Formations en salle interactives",
+    image: "/images/projets/formalive.webp",
+    probleme:
+      "Pendant une formation, le formateur ne sait pas toujours qui a compris et qui a décroché. Les questions restent souvent sans réponse parce que personne n'ose les poser, et les participants ont du mal à suivre les diapos projetées au fond de la salle.",
+    objectifs: [
+      "Rendre les formations en salle vraiment interactives",
+      "Permettre au formateur de voir en temps réel le niveau de compréhension du groupe",
+      "Donner la parole à tous les participants, y compris de façon anonyme",
+    ],
+    fonctionnalites: [
+      "Participants sans compte, par QR code : diaporama en direct sur le téléphone, retour en arrière et prise de notes",
+      "« Météo de compréhension » sur chaque diapo : Compris, À revoir, Perdu",
+      "Quiz, vrai/faux, questions ouvertes et auto-évaluations, avec une correction pour chacun",
+      "Questions à la salle, anonymes si on le souhaite, avec des votes",
+      "Tableau de bord formateur en temps réel : diapo en cours et suivante, minuteur, compréhension du groupe avec alerte si beaucoup décrochent",
+      "Import de présentations PowerPoint, diaporama créé par l'IA à partir d'un texte et suggestions de questions de quiz",
+      "Écran pour le vidéoprojecteur, feuille de présence en PDF, rapport de session et témoignages modérés",
+      "Sécurité : tables fermées à l'accès public, jetons des participants hachés, données personnelles visibles uniquement par le formateur",
+    ],
+    technologies: [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "PostgreSQL (Supabase)",
+      "Prisma",
+      "Supabase Realtime",
+      "IA (Gemini / Claude)",
+      "Vercel",
+    ],
+    role: "Conception et développement complet",
+    statut: "terminé",
+    demo: "https://formalive.vercel.app",
+    github: "https://github.com/KOUAKOU-FRANCK/formalive",
+    vedette: true,
+    afficher: true,
+  },
+  {
     id: "certificats-etat-civil",
     nom: "Gestion des certificats administratifs",
     image: "/images/projets/certificats-etat-civil.webp",
