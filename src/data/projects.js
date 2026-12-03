@@ -117,7 +117,7 @@ export const projects = [
     ],
     technologies: ["Laravel", "PHP", "MySQL"],
     role: "Conception et développement complet",
-    statut: "en cours", // À confirmer avec Franck : terminé ?
+    statut: "terminé",
     demo: null,
     github: null, // Le dépôt public ne contient pas encore le code
     vedette: true,
@@ -189,7 +189,7 @@ export const projects = [
     ],
     technologies: ["React Native", "Expo"],
     role: "Développement",
-    statut: "prototype",
+    statut: "terminé",
     demo: null,
     github: "https://github.com/KOUAKOU-FRANCK/MonApp2",
     vedette: false,
